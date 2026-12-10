@@ -7,7 +7,7 @@
 -->
 
 <a href="https://github.com/ammad981">
-  <img src="./assets/header.svg" width="100%" alt="Ammad Qureshi — Full-Stack Engineer, AI Builder, COO & Lead Engineer at Kryft, Co-Founder of Ranker Systems" />
+  <img src="./assets/header.svg" width="100%" alt="Ammad Qureshi. Building AI products, marketplaces and commerce platforms. COO & Lead Engineer at Kryft, Co-Founder of Ranker Systems." />
 </a>
 
 <p align="center">
