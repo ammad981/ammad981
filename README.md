@@ -17,10 +17,6 @@
 
 <br/><br/>
 
-<img src="./assets/arsenal.svg" width="100%" alt="The Arsenal — 125 tools across languages, frontend, backend, data, AI, mobile, commerce, cloud and testing." />
-
-<br/><br/>
-
 <h2 align="center">🗂️ Case Files</h2>
 <p align="center"><sub>Most of my code lives in private client &amp; company repos — so here's the work, not the repo list.</sub></p>
 
@@ -62,6 +58,10 @@
 </details>
 
 <br/>
+
+<img src="./assets/arsenal.svg" width="100%" alt="The Arsenal — 125 tools across languages, frontend, backend, data, AI, mobile, commerce, cloud and testing." />
+
+<br/><br/>
 
 <img src="./assets/night-owl.svg" width="100%" alt="Night Owl Radar — 42% of my commits happen between 10 PM and 6 AM; peak hour is 3 AM; Saturday is my busiest day." />
 
