@@ -37,15 +37,17 @@ jobs:
             dist/snake.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#0b1020,#2e1065,#5b21b6,#8b5cf6,#c4b5fd
 
       - name: Collect artwork
+        # snk runs in Docker and leaves dist/ owned by root, so publish from a fresh folder.
         run: |
-          mkdir -p dist
-          cp profile-3d-contrib/*.svg dist/
+          mkdir -p publish
+          cp dist/*.svg publish/
+          cp profile-3d-contrib/*.svg publish/
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: publish
           keep_history: false
           commit_message: "chore: regenerate profile art"
         env:
