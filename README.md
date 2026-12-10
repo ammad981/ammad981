@@ -59,7 +59,7 @@
 
 <br/>
 
-<img src="./assets/arsenal.svg" width="100%" alt="The Arsenal — 125 tools across languages, frontend, backend, data, AI, mobile, commerce, cloud and testing." />
+<img src="./assets/arsenal.svg" width="100%" alt="Tech stack — 125 tools across languages, frontend, backend, data, AI, mobile, commerce, cloud and testing." />
 
 <br/><br/>
 
