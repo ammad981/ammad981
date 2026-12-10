@@ -10,12 +10,6 @@
   <img src="./assets/header.svg" width="100%" alt="Ammad Qureshi. Building AI products, marketplaces and commerce platforms. COO & Lead Engineer at Kryft, Co-Founder of Ranker Systems." />
 </a>
 
-<p align="center">
-  <a href="https://kryft.dev"><img src="https://img.shields.io/badge/COO_&_Lead_Engineer-Kryft-22d3ee?style=for-the-badge&labelColor=0b1020" alt="Kryft" /></a>
-  <a href="https://rankersystems.com"><img src="https://img.shields.io/badge/Co--Founder_·_Tech_Director-Ranker_Systems-a78bfa?style=for-the-badge&labelColor=0b1020" alt="Ranker Systems" /></a>
-  <img src="https://img.shields.io/badge/SZABIST-Islamabad-f472b6?style=for-the-badge&labelColor=0b1020" alt="SZABIST Islamabad" />
-  <img src="https://komarev.com/ghpvc/?username=ammad981&label=visitors&color=4ade80&style=for-the-badge&labelColor=0b1020" alt="profile visitors" />
-</p>
 
 <br/>
 
