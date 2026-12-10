@@ -1,0 +1,52 @@
+name: profile-art
+
+# Regenerates the 3D contribution city + the contribution snake.
+# Runs daily at 22:00 UTC = 03:00 in Islamabad (my peak commit hour, naturally).
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-art.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-art
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: 3D contribution city
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Contribution snake
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#0b1020,#2e1065,#5b21b6,#8b5cf6,#c4b5fd
+
+      - name: Collect artwork
+        run: |
+          mkdir -p dist
+          cp profile-3d-contrib/*.svg dist/
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "chore: regenerate profile art"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

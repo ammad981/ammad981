@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="WowAITech: AI consulting platform: a chat assistant that captures leads, a voice agent that books calls, Stripe store.">
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".9"/><stop offset=".4" stop-color="#1e293b"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".5"/></linearGradient>
+<radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1e293b"/></pattern>
+<clipPath id="cl"><rect width="600" height="320" rx="20"/></clipPath>
+<style>
+.mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.sans{font-family:'Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Arial,sans-serif}
+.in{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.sh{animation:sh 5s ease-in-out infinite}
+@keyframes sh{0%,100%{opacity:.6}50%{opacity:1}}
+.scan{animation:scan 4s linear infinite}
+@keyframes scan{from{transform:translateX(-200px)}to{transform:translateX(800px)}}
+</style></defs>
+<g clip-path="url(#cl)"><rect width="600" height="320" fill="#070a14"/><rect width="600" height="320" fill="url(#dots)" opacity=".6"/><rect width="600" height="320" fill="url(#gl)" class="sh"/>
+<rect class="scan" x="0" y="0" width="160" height="2" fill="#22d3ee" opacity=".7"/></g>
+<rect x="1" y="1" width="598" height="318" rx="19" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<g class="in">
+<text x="28" y="44" class="mono" font-size="12" letter-spacing="1.5" fill="#22d3ee">CASE FILE 01  <tspan fill="#475569">·</tspan>  <tspan fill="#94a3b8">AI SAAS · #1 CONTRIBUTOR</tspan></text>
+<text x="28" y="92" class="sans" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-.5">WowAITech</text>
+<text x="28" y="128" class="sans" font-size="15.5" fill="#94a3b8">AI consulting platform: a chat assistant that captures</text>
+<text x="28" y="150" class="sans" font-size="15.5" fill="#94a3b8">leads, a voice agent that books calls, Stripe store.</text>
+<text x="28" y="222" class="sans" font-size="40" font-weight="800" fill="#22d3ee">1,173</text>
+<text x="144.0" y="214" class="mono" font-size="12.5" fill="#64748b">commits · #1 on the repo</text>
+<g transform="translate(28.0 252)"><rect width="104.0" height="26" rx="8" fill="#0d1324" stroke="#1e293b"/>
+<path transform="translate(9 6) scale(.5833)" d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z" fill="#e2e8f0"/>
+<text x="28" y="17.5" class="mono" font-size="11" fill="#cbd5e1">Next.js 16</text></g>
+<g transform="translate(139.0 252)"><rect width="64.4" height="26" rx="8" fill="#0d1324" stroke="#1e293b"/>
+<path transform="translate(9 6) scale(.5833)" d="M12.445.002a45.529 45.529 0 0 0-5.252 8.146 8.595 8.595 0 0 1-.555-.53 27.796 27.796 0 0 0-1.205-1.542 8.762 8.762 0 0 0-1.251 2.12 20.743 20.743 0 0 0-1.448 5.88 8.867 8.867 0 0 0 .338 3.468c1.312 3.48 3.794 5.593 7.445 6.337 3.055.438 5.755-.333 8.097-2.312 2.677-2.59 3.359-5.634 2.047-9.132a33.287 33.287 0 0 0-2.988-5.59A91.34 91.34 0 0 0 12.615.053a.216.216 0 0 0-.17-.051Zm-.336 3.906a50.93 50.93 0 0 1 4.794 6.552c.448.767.817 1.57 1.108 2.41.606 2.386-.044 4.354-1.951 5.904-1.845 1.298-3.87 1.683-6.072 1.156-2.376-.737-3.75-2.335-4.121-4.794a5.107 5.107 0 0 1 .242-2.266c.358-.908.79-1.774 1.3-2.601l1.446-2.121a397.33 397.33 0 0 0 3.254-4.24Z" fill="#E36002"/>
+<text x="28" y="17.5" class="mono" font-size="11" fill="#cbd5e1">Hono</text></g>
+<g transform="translate(210.4 252)"><rect width="104.0" height="26" rx="8" fill="#0d1324" stroke="#1e293b"/>
+<path transform="translate(9 6) scale(.5833)" d="m8.213.063 8.879 12.136-8.67 11.739h2.476l8.665-11.735-8.89-12.14Zm4.728 0 9.02 11.992-9.018 11.883h2.496L24 12.656v-1.199L15.434.063ZM7.178 2.02.01 11.398l-.01 1.2 7.203 9.644 1.238-1.676-6.396-8.556 6.361-8.313Z" fill="#F38020"/>
+<text x="28" y="17.5" class="mono" font-size="11" fill="#cbd5e1">CF Workers</text></g>
+<g transform="translate(321.4 252)"><rect width="84.2" height="26" rx="8" fill="#0d1324" stroke="#1e293b"/>
+<path transform="translate(9 6) scale(.5833)" d="M5.353 11.823a1.036 1.036 0 0 0-.395-1.422 1.063 1.063 0 0 0-1.437.399L.138 16.702a1.035 1.035 0 0 0 .395 1.422 1.063 1.063 0 0 0 1.437-.398l3.383-5.903Zm11.216 0a1.036 1.036 0 0 0-.394-1.422 1.064 1.064 0 0 0-1.438.399l-3.382 5.902a1.036 1.036 0 0 0 .394 1.422c.506.283 1.15.104 1.438-.398l3.382-5.903Zm7.293-4.525a1.036 1.036 0 0 0-.395-1.422 1.062 1.062 0 0 0-1.437.399l-3.383 5.902a1.036 1.036 0 0 0 .395 1.422 1.063 1.063 0 0 0 1.437-.399l3.383-5.902Zm-11.219 0a1.035 1.035 0 0 0-.394-1.422 1.064 1.064 0 0 0-1.438.398l-3.382 5.903a1.036 1.036 0 0 0 .394 1.422c.506.282 1.15.104 1.438-.399l3.382-5.902Z" fill="#C5F74F"/>
+<text x="28" y="17.5" class="mono" font-size="11" fill="#cbd5e1">Drizzle</text></g>
+<g transform="translate(412.6 252)"><rect width="77.6" height="26" rx="8" fill="#0d1324" stroke="#1e293b"/>
+<path transform="translate(9 6) scale(.5833)" d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.594-7.305h.003z" fill="#635BFF"/>
+<text x="28" y="17.5" class="mono" font-size="11" fill="#cbd5e1">Stripe</text></g>
+<g transform="translate(497.2 252)"><rect width="77.6" height="26" rx="8" fill="#0d1324" stroke="#1e293b"/>
+<path transform="translate(9 6) scale(.5833)" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z" fill="#D97757"/>
+<text x="28" y="17.5" class="mono" font-size="11" fill="#cbd5e1">Claude</text></g>
+<text x="572" y="44" text-anchor="end" class="mono" font-size="12" fill="#64748b">↗ wowaitech.com</text>
+</g></svg>
